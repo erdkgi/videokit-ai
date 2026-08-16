@@ -85,6 +85,13 @@
 * 自动配画面与音乐、生成语音与字幕；也可长视频提炼高光。
 * 常用于把博客/白皮书快速改造为社媒短视频。
 
+## **[videos.social](https://videos.social/?utm_source=erdkgi-videokit-ai&utm_medium=directory&utm_campaign=listing-wave-d)**
+
+把博客、PDF 和提示词转成可编辑的无脸视频。
+
+* 面向内容营销和社交短视频：输入博客、PDF 或提示词，生成可编辑的脚本、分镜和配音。
+* 起步：免费 1 次渲染；积分包从 $10 起；1 积分 = 1 次渲染。
+
 ## **[VEED](https://www.veed.io)**
 
 一站式在线编辑 + AI头像口播。
